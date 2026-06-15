@@ -2,7 +2,7 @@
 ## El nuevo sistema operativo comercial para ventas, servicio y crecimiento empresarial
 
 **Autor:** Luis Daniel Gomez  
-**Cargo:** Founder & CEO, [RevyAI](https://revyai.io/) 
+**Cargo:** Founder & CEO, [RevyAI](https://revyai.io/)
 **Fecha:** Junio 2026
 
 ---
