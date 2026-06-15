@@ -63,14 +63,6 @@ La oportunidad tecnológica surge de la convergencia de cinco tendencias:
 
 El resultado es un nuevo espacio competitivo. Las organizaciones que integren IA con procesos de ventas y servicio de manera rigurosa podrán operar con mayor cobertura, consistencia y velocidad que aquellas que se limiten a pilotos aislados. La ventaja no viene solo del modelo, sino del sistema: datos, herramientas, reglas, observabilidad y gestión del cambio.
 
-### Gráfico sugerido
-
-**Gráfico 1. Evolución del trabajo comercial de 2023 a 2026**  
-Eje horizontal: etapas del ciclo comercial.  
-Eje vertical: nivel de automatización.  
-Comparar manual, copiloto y agente autónomo por etapa.
-
----
 
 ## Estado de la Industria
 
